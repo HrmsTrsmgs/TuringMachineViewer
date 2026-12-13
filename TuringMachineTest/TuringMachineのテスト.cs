@@ -1,8 +1,5 @@
-﻿using Marimo.TuringMachineViewer.TuringMachine;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
+﻿using AwesomeAssertions;
+using Marimo.TuringMachineViewer.TuringMachine;
 using Xunit;
 
 namespace Marimo.TuringMachineViewer.Test.TuringMachine
@@ -25,7 +22,7 @@ namespace Marimo.TuringMachineViewer.Test.TuringMachine
 
             while (machine.MoveNext()) ;
 
-            machine.Tape.ToString().Is("*****_");
+            machine.Tape.ToString().Should().Be("*****_");
         }
 
         [Fact]
@@ -69,7 +66,7 @@ namespace Marimo.TuringMachineViewer.Test.TuringMachine
 
             while (machine.MoveNext()) ;
 
-            machine.Tape.ToString().Is("1111111_____");
+            machine.Tape.ToString().Should().Be("1111111_____");
         }
     }
 }
