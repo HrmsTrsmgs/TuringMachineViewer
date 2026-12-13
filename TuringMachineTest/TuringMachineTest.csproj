@@ -17,6 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Compile Include="..\Console\Multiplication.cs" Link="Multiplication.cs" />
     <ProjectReference Include="..\TuringMachine\TuringMachine.csproj" />
   </ItemGroup>
 
