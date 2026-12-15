@@ -11,4 +11,4 @@
 
 ## 開発工程と技術規約
 
-出典は `codex-workflows` の `ffdcf2b4693b1309b609a5efbe1df3fb4aa8850e`。振る舞いの追加・変更、不具合修正、挙動を維持するリファクタリングでは `tdd-workflow` `2026-12-16.2` を使う。C#では対応する `csharp-conventions` を使う。対応版を確認できない用途だけ、[TDD手順](docs/ai-instructions/tdd-workflow/SKILL.md) または [C#規約](docs/ai-instructions/csharp-conventions/SKILL.md) を使う。
+出典は `codex-workflows` の `5888d239df2b9ceaf36bd1bc8a2906e116f4baca`。振る舞いの追加・変更、不具合修正、挙動を維持するリファクタリングでは `tdd-workflow` `2026-12-16.3` を使う。C#では対応する `csharp-conventions` を使う。対応版を確認できない用途だけ、[TDD手順](docs/ai-instructions/tdd-workflow/SKILL.md) または [C#規約](docs/ai-instructions/csharp-conventions/SKILL.md) を使う。
