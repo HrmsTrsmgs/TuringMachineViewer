@@ -1,8 +1,5 @@
-﻿using Marimo.TuringMachineViewer.TuringMachine;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
+﻿using AwesomeAssertions;
+using Marimo.TuringMachineViewer.TuringMachine;
 using Xunit;
 
 namespace Marimo.TuringMachineViewer.Test.TuringMachine
@@ -25,51 +22,20 @@ namespace Marimo.TuringMachineViewer.Test.TuringMachine
 
             while (machine.MoveNext()) ;
 
-            machine.Tape.ToString().Is("*****_");
+            machine.Tape.ToString().Should().Be("*****_");
         }
 
+        /// <summary>
+        /// 3 と 2 の積を表す星印 6 個と、その後ろの半角空白 6 個を停止時に確認する。
+        /// </summary>
         [Fact]
         public void 掛け算ができます()
         {
-            var machine =
-                new Machine(' ',
-                "1",
-                "***X**".ToCharArray(),
-                ("1", '*', '*', Direction.Left, "2"),
-                ("2", ' ', '-', Direction.Right, "3"),
-                ("3", ' ', ' ', Direction.Left, "4"),
-                ("3", '-', '-', Direction.Right, "3"),
-                ("3", '*', '*', Direction.Right, "3"),
-                ("3", 'X', 'X', Direction.Right, "3"),
-                ("3", 'A', 'A', Direction.Right, "3"),
-                ("4", '*', ' ', Direction.Left, "5"),
-                ("4", 'X', 'X', Direction.Left, "10"),
-                ("5", '*', '*', Direction.Left, "5"),
-                ("5", 'X', 'X', Direction.Left, "6"),
-                ("6", '-', '-', Direction.Right, "9"),
-                ("6", '*', 'A', Direction.Left, "7"),
-                ("6", 'A', 'A', Direction.Left, "6"),
-                ("7", ' ', '*', Direction.Right, "8"),
-                ("7", '-', '-', Direction.Left, "7"),
-                ("7", '*', '*', Direction.Left, "7"),
-                ("8", '-', '-', Direction.Right, "8"),
-                ("8", '*', '*', Direction.Right, "8"),
-                ("8", 'X', 'X', Direction.Left, "6"),
-                ("8", 'A', 'A', Direction.Right, "8"),
-                ("9", ' ', ' ', Direction.Left, "4"),
-                ("9", '*', '*', Direction.Right, "9"),
-                ("9", 'X', 'X', Direction.Right, "9"),
-                ("9", 'A', '*', Direction.Right, "9"),
-                ("10", '-', '*', Direction.Right, "11"),
-                ("10", '*', '*', Direction.Left, "10"),
-                ("11", ' ', ' ', Direction.NotMove, "12"),
-                ("11", '*', ' ', Direction.Right, "11"),
-                ("11", 'X', ' ', Direction.Right, "11"),
-                ("11", 'A', ' ', Direction.Right, "11"));
+            var tested = Multiplication.Create("***X**");
 
-            while (machine.MoveNext()) ;
+            while (tested.MoveNext()) ;
 
-            machine.Tape.ToString().Is("1111111_____");
+            tested.Tape.ToString().Should().Be("******" + new string(' ', 6));
         }
     }
 }
