@@ -24,3 +24,5 @@ Issueの発生元分類と未分類を含む検索には、共通指示 `2026-12
 ## 開発工程と技術規約
 
 出典は `codex-workflows` の `5888d239df2b9ceaf36bd1bc8a2906e116f4baca`。振る舞いの追加・変更、不具合修正、挙動を維持するリファクタリングでは `tdd-workflow` `2026-12-16.3` を使う。C#では対応する `csharp-conventions` を使う。対応版を確認できない用途だけ、[TDD手順](docs/ai-instructions/tdd-workflow/SKILL.md) または [C#規約](docs/ai-instructions/csharp-conventions/SKILL.md) を使う。
+
+複数項目を扱うチャットでは、Codexの作業完了・報告・レビュー依頼・判断や承認待ちの末尾に、全体の件数とともに作業ツリー名も示す。複数の作業ツリーを扱う場合は、リポジトリ名と作業ツリー名でそれぞれ示す。
