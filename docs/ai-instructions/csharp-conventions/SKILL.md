@@ -63,3 +63,7 @@ Kizamu、両AsData、Kotowariで育てた規約を統合したもの。既存の
 - 現在時刻・経過時間・タイマーをテストから制御するときは、Microsoft公式の `FakeTimeProvider`（`Microsoft.Extensions.TimeProvider.Testing`）を `TimeProvider` として渡す。テストの前提に合う初期時刻を設定し、経過時間は `Advance` で進める。
 - 実行順序、共有出力、個人のパス、カルチャー、時刻へ不必要に依存しない。一時ファイルはテストごとに分け、可能なら終了時に削除する。無関係な網羅のためだけにケースを増やさない。
 - AwesomeAssertionsかFluentAssertionsかはプロジェクトの採用状態に従う。このSkillの適用だけで移行・追加しない。
+
+## 公開ライブラリAPIの設計
+
+プロジェクトと共通規約で未規定の .NET 公開ライブラリAPIの設計判断には、[『Framework Design Guidelines』第3版（2020年）](https://www.informit.com/store/framework-design-guidelines-conventions-idioms-and-9780135896464) の該当箇所を既定の指針として使う。第3版の本文を確認できない場合は、[Microsoft Learnの公開抜粋](https://learn.microsoft.com/dotnet/standard/design-guidelines/) を第2版の資料として参照できる。既存の公開契約をこの指針だけを理由に変更しない。
