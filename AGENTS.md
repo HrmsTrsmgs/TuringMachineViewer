@@ -1,29 +1,10 @@
-# TuringMachineViewer の作業指示
+# TuringMachineViewer project instructions
 
-Codexでは、TDDに伴う一般作業も既存の進行役が直接割り当て、検証と差し戻しを取りまとめる。TDD以外は会話担当が直接割り当てる。
+Use the installed common instructions if they match the versions below. Otherwise use the bundled English files. The common sources come from codex-workflows commit `abfd81081331f719d78072089c064373fd25c543`.
 
-導入済みの共通指示 `2026-12-22.1` とTDD手順 `2026-12-22.1`（`codex-workflows` の `8e945a244e73d9d1519999e05a4ade7cb958b08f`）を用途ごとに優先する。固有の手順・待機設定は維持する。Codexでは定型の一般作業はLuna中、原因調査・文書や設定の変更はTerra中を既定とし、役割別の明示指定を優先する。担当の起動・交代時にモデルと推論レベルを明記し、実設定を照合する。不一致なら再利用と依存する後続作業を止め、差分・承認を保って正しい設定で引き継ぐ。TDD進行役は環境別の担当表で工程担当を選ぶ。会話担当は対話・判断・承認を担う。
+- Common instructions 2026-12-23.1 · [bundled English guide](docs/ai-instructions/shared/common-guidance.md)
+- C#/.NET · [bundled English instructions](docs/ai-instructions/shared/csharp-conventions/SKILL.md)
+- TDD 2026-12-22.1 · [bundled English instructions](docs/ai-instructions/shared/tdd-workflow/SKILL.md)
 
-
-導入済みの共通指示が 2026-12-22.1、tdd-workflow が 2026-12-22.1 (codex-workflows 8e945a244e73d9d1519999e05a4ade7cb958b08f) なら、以下の旧版指定より優先する。固有の手順と制約は守る。未導入・版違い・版不明の場合は従来の手順に従う。
-
-Issueの発生元分類と未分類を含む検索には、共通指示 `2026-12-16.1`（`codex-workflows` の `c0468083fb1aa416a41f91fe6d98e0233b987372`）の該当規則を適用する。
-
-* 管理側がIssueを起票するときは、起票者にかかわらず、課題が発生したプロジェクトで分類する。起票先のプロジェクト内で発生した課題には `source:internal`、他プロジェクトからの依頼・報告には `source:cross-project` を付ける。依頼元は公開できる範囲でプロジェクト名や関連Issueへのリンクで示す。外部利用者にラベル付けを求めない。
-* 外部から届いたIssueを調べるときは、`source:cross-project` が付いたものと、上記のどちらも付いていない未分類のものを両方確認する。起票者や他のラベルで除外しない。外部利用者からの代理起票や発生元が不明なものも未分類に含め、未分類だけを根拠に外部由来と断定しない。
-
-最初に[プロジェクト固有の指示](docs/ai-instructions/project.md)で変更対象と検証範囲を確認する。ユーザーの最新の指示とプロジェクト固有の制約を優先する。
-
-## 共通版の選び方
-
-正本は `codex-workflows` のコミット `5888d239df2b9ceaf36bd1bc8a2906e116f4baca`。用途ごとに対応する導入版を使い、未導入または対応を確認できない場合は下表の同梱版を使う。同じ用途で両方を読み込まない。
-
-| 用途 | 導入版 | 同梱版 |
-| --- | --- | --- |
-| 委任、設計、テスト設計、Git、レビュー | 個人共通AGENTS `2026-12-12.1` | [共通指示](docs/ai-instructions/common-guidance.md) |
-| C#の実装、テスト、静的検査 | 上記コミットに対応する `csharp-conventions` | [C#規約](docs/ai-instructions/csharp-conventions/SKILL.md) |
-| 振る舞いの追加・変更、不具合修正、リファクタリング | `tdd-workflow` `2026-12-16.3` | [TDD手順](docs/ai-instructions/tdd-workflow/SKILL.md) |
-
-調査・設計・実装・テスト・レビューの委任と担当の継続利用は、選択した共通指示の「開発環境とセキュリティ」に従う。TDDでは進行役と工程担当が同じ版を使う。振る舞いを変える場合はテスト記述から、挙動を保つ整理はリファクタリングの要否判定から始める。
-
-複数項目を扱うチャットでは、Codexの作業完了・報告・レビュー依頼・判断や承認待ちの末尾に、全体の件数とともに作業ツリー名も示す。複数の作業ツリーを扱う場合は、リポジトリ名と作業ツリー名でそれぞれ示す。
+Choose one common source for each purpose. Use the common versions listed here in place of earlier common-version selections in the project documents. Preserve the project-specific commands, policy exceptions, approval requirements and stopping points. Read the project-specific guidance before acting.
+Read [the existing project instructions in Japanese](AGENTS.ja.md) and follow their project-specific rules and references.
